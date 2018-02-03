@@ -9,6 +9,7 @@ Objective:
  The Key objective is to focus on all the python basics and to execute better code with zero defects and reach the expected output.
 
 Features:
+
 	1. Proper indentation
 
         2. Easy understanding
@@ -24,6 +25,7 @@ Configuration:
    IDE: PycharmCE2017
 
    LANGUAGE: Python 3
+
 INPUT/OUTPUT:
 
 1)For any web application login, the user password needto be validated against database rules. For My UMKC web application following are the criteria for valid password:a)The password length should be in range 6-16 charactersb)Should have atleast one numberc)Should have atleast  one special character in [$@!*]d)Should have atleast  one lowercase and atleast  one uppercase characterUse loops to write a python program for the above scenario.
@@ -32,6 +34,7 @@ INPUT/OUTPUT:
 ![](https://github.com/harikaadivanne/Python/blob/master/Lab%201/Documentation/2.PNG)
 
 Implementation:
+
 For the given conditions the above code is implemented as follows.
 *Initially imported regular expressions and declared a variable for the output, for the given conditions i have used while loop where it will check all the condition and returns as valid password for the variable true and else it will break the loop and print as invalid password.
 
@@ -39,6 +42,7 @@ For the given conditions the above code is implemented as follows.
 ![](https://github.com/harikaadivanne/Python/blob/master/Lab%201/Documentation/3.PNG)
 
 Implementation:
+
 *Here i have used the longest word and also to print the reverse word
 
 *In that i have searched the longest word in the given input list by initializing the object(harika = '') and compared every word among the list it prints the longest word
@@ -71,4 +75,22 @@ Implementation:
 *Created intersection and union for the subjects and list of students
 
 *Print the results
+
+
+Deployment:
+Code has executed in IDE pycharm environment using Python 3 language by creating folder which has all the pycharm files with .py extension. Codes are executed n .py files and the results are shown in console. If it is executed with code 0 then the code has no errors or else it will show the module errors.
+
+Limitation:
+
+*Version compatibility
+
+*speed
+
+
+
+References:
+
+https://www.learnpython.org/
+
+https://www.geeksforgeeks.org/python/
 
