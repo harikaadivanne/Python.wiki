@@ -34,11 +34,14 @@ INPUT/OUTPUT:
 
 IMPLEMENTATION:
 Initially created a list for books and its range and set the input entry for minimum and maximum values. Created an empty list where the loop will be iterated for checking the minimum and maximum range and display the book names in the selected range.
+
 2. Contact List:
-![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/3.png)
-![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/4.png)
-![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/5.png)
+
+![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/3.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/4.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/5.PNG)
 Implementation:
+
 Initially created two empty lists for contact list and dictionary (used the iterative loop) where user can enter the contact name, number and email id and print the contact list. Using the if condition loop by providing the options it displays the name, number or email id.
 3. Student Enrollment System:
 
