@@ -2,11 +2,16 @@ LAB ASSIGNMENT 2
       			   PYTHON AND DEEP LEARNING
 
 Author:
+
 Harika adivanne
+
 Class id: 02
 Objective: 
+
 The Key objective is to focus on all the python basics and to execute better code with zero defects and reach the expected output.
+
 Features:
+
 •	Proper indentation
 •	Easy understanding
 •	Loops
@@ -17,6 +22,7 @@ Features:
 •	Inheritance concepts like Single and Multiple inheritance 
 •	Use of Private data member
 •	Super call function
+
 Configuration:
 •	IDE: PycharmCE2017
 •	LANGUAGE: Python 3
@@ -24,6 +30,7 @@ INPUT/OUTPUT:
 1.	BOOK DICTIONARY:
 ![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/1.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/Lab2/Documentation/2.png)
+
 IMPLEMENTATION:
 Initially created a list for books and its range and set the input entry for minimum and maximum values. Created an empty list where the loop will be iterated for checking the minimum and maximum range and display the book names in the selected range.
 2. Contact List:
