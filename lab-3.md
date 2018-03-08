@@ -51,7 +51,7 @@ Implementation:
 
 *Imported data and also installed sklearn package. Data is divided into training and testing sets.  Set the SVM data to the training set with the test size of 0.2 and random state=123 and using y_pred predicted the test results. Printed the accuracy of linear model and then fit SVM into training set and calculated the accuracy of RBF kernel.
 
-  From the above analysis both the kernel and RBF accuracy results similar with a slight difference with random state=123 .If there is a change in random state it results as same as below with random state=456.
+  From the above analysis both the kernel and RBF accuracy results similar with a slight difference by changing the c and gamma values we can change the accuracy as equal. I predict RBF kernel is better fit model as class 3 and class 2 of iris data are not linearly separated. Using  linear kernel for this data is not ideal.
 
 ![](https://github.com/harikaadivanne/Python/blob/master/Lab%203/Documentation/2.3.PNG)
 
