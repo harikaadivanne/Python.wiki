@@ -44,10 +44,14 @@ EVALUATION:
 
 Source code:
 
+![](https://github.com/harikaadivanne/Python/blob/master/DL%201/DOCUMENTATION/1.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%201/DOCUMENTATION/2.PNG)
 Here I have used packages like pandas and sklearn to fit the data into data frame and divided the data into training and testing and used one hot encoding to make computation easier. To implement logistic regression here I have used iris data and calculated accuracy.
 
 OUTPUT:
-
+![](https://github.com/harikaadivanne/Python/blob/master/DL%201/DOCUMENTATION/3.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%201/DOCUMENTATION/4.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%201/DOCUMENTATION/board.jpeg)
 
 
 CONCLUSION:
