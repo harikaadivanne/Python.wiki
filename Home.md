@@ -63,6 +63,14 @@ Training Model:
 Output:
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/output%202.1.1.jpeg)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/output%202.1.2.jpeg)
+Graphs:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o1.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o2.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o3.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o4.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o5.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o6.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/o7.jpeg)
 
 CONCLUSION:
 
