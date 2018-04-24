@@ -36,7 +36,7 @@ WORKFLOW
 
 DATASETS:
 
-Iris data set is used to implement the CNN model. This dataset has five different classes in it to predict the accuracy and loss.
+Data set is used to implement the CNN model. This dataset has five different classes in it to predict the accuracy and loss.
 
 PARAMETERS:
 
@@ -47,7 +47,22 @@ Filter size
 EVALUATION:
 
 Source code:
-
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/1.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/3.jpeg)
+Graph:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/4.jpeg)
+Training Model:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.1.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.2.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.3.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.4.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.5.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.6.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/2.7.jpeg)
+Output:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/output%202.1.1.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%202/DOCUMENTATION/output%202.1.2.jpeg)
 
 CONCLUSION:
 
