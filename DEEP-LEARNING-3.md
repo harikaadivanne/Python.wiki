@@ -72,12 +72,14 @@ Source code:
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM1.PNG)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM2.PNG)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM3.PNG)
+
 OUTPUT:
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLACNN.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLARNN.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLARNN1.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLALSTM.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLALSTM1.png)
+
 GRAPHS:
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/graph1.png)
 ![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/graph2.jpeg)
