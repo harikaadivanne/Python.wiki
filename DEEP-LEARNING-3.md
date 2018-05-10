@@ -1,5 +1,7 @@
 DEEP LEARNING
-			         LAB ASSIGNMNET – 3
+
+LAB ASSIGNMNET – 3
+
 NAME: HARIKA ADIVANNE
 
 CLASS ID: 02
@@ -61,3 +63,26 @@ No. of steps
 EVALUATION:
 
 Source code:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/CNN1.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/CNN2.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/CNN3.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/RNN1.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/RNN2.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/RNN3.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM1.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM2.PNG)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/LSTM3.PNG)
+OUTPUT:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLACNN.png)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLARNN.png)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLARNN1.png)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLALSTM.png)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/SLALSTM1.png)
+GRAPHS:
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/graph1.png)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/graph2.jpeg)
+![](https://github.com/harikaadivanne/Python/blob/master/DL%203/DOCUMENTATION/graph3.jpeg)
+
+CONCLUSION:
+
+Here from the above observation I conclude that CNN has high accuracy and loss but if there is change in hyper parameters or network parameters there will be an increase in other models. Therefore for more number of steps I conclude LSTM ids better than accuracy.
